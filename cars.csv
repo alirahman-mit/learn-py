@@ -1,0 +1,16 @@
+brand,model,year,horsepower,fuel_type,price_usd
+Toyota,Corolla,2021,139,Gasoline,20000
+Honda,Civic,2022,158,Gasoline,22000
+Ford,Focus,2020,160,Gasoline,21000
+Chevrolet,Malibu,2021,160,Gasoline,23000
+BMW,320i,2023,255,Gasoline,42000
+Audi,A4,2022,261,Gasoline,41000
+Mercedes-Benz,C200,2023,204,Gasoline,45000
+Hyundai,Elantra,2021,147,Gasoline,19500
+Kia,Forte,2020,147,Gasoline,18500
+Nissan,Altima,2022,188,Gasoline,24500
+Tesla,Model 3,2023,283,Electric,42000
+Toyota,Prius,2021,121,Hybrid,24000
+Honda,Accord,2022,192,Gasoline,26500
+Mazda,3,2021,186,Gasoline,21000
+Subaru,Impreza,2020,152,Gasoline,20500
